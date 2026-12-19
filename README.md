@@ -1,4 +1,7 @@
 <p align="center">
+  <img src="logo.png" alt="Unity Bridge — NetOps" width="100%" />
+</p>
+<p align="center">
   <a href="https://github.com/systems-jackal">
     <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=520b0a&fontSize=54&height=90&width=538&text=Jackal%20Systems" alt="Jackal Systems" />
   </a>
